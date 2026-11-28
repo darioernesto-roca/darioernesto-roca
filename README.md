@@ -19,7 +19,7 @@ I build, maintain, audit, migrate, optimize, and troubleshoot websites for busin
 
 ## About me
 
-- 🔭 I’m currently working as a **Full-Stack Web Developer for <a href="https://stubgroup.com/meet-our-team/" target="_blank">StubGroup</a>** and collaborating with **<a href="https://observatoirenature.org/observatorio/notre-equipe/#dario-ernesto-roca" target="_blank">OIDN, Observatoire International des Droits de la Nature</a>**.
+- 🔭 I’m currently working as a **Full-Stack Web Developer for <a href="https://stubgroup.com/meet-our-team/" target="_blank">StubGroup</a>** and collaborating with **<a href="https://observatoirenature.org/observatorio/notre-equipe/#dario-ernesto-roca" target="_blank">OIDN - Observatoire International des Droits de la Nature</a>**.
 
 - 🧩 My work is focused on **Node.js, Express.js, Shopify, WordPress development, technical SEO, website performance, hosting/DNS troubleshooting, migrations, e-commerce, and client website support**.
 
@@ -29,7 +29,7 @@ I build, maintain, audit, migrate, optimize, and troubleshoot websites for busin
 
 - 🚀 I enjoy building internal tools, landing page systems, automations, custom front-end interactions, SEO-friendly templates, and workflows that help marketing teams move faster.
 
-- 🌱 I’m currently learning and improving in **Java, Spring Boot, Python, cybersecurity, backend architecture, and deeper Node.js patterns**.
+- 🌱 I’m currently learning and improving in **Java, Spring Boot, Python, cybersecurity, architecture patterns, and deeper Node.js patterns**.
 
 - 💬 Ask me about **WordPress, Elementor, WooCommerce, Shopify, Webflow, PHP, JavaScript, SEO, DNS, hosting, migrations, Core Web Vitals, accessibility, schema, GTM, GA4, technical audits, and website troubleshooting**.
 
